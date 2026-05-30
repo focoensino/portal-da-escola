@@ -4,93 +4,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hub FOCO ENSINO | Portal de Ferramentas Educacionais</title>
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>{ }</text></svg>"
-        type="image/svg+xml">
+    <title>FOCO ENSINO | Portal Educacional</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦖</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <style>
-        /* ===== VARIÁVEIS CSS ATUALIZADAS ===== */
-        :root {
-            /* Sistema de cores principal - Gradiente azul/roxo */
-            --primary: #0ea5e9;
-            --primary-dark: #0284c7;
-            --secondary: #7e22ce;
-            --secondary-dark: #6b21a8;
-            --accent: #ec4899;
-            --accent-dark: #db2777;
-            --success: #22d3ee;
-            --success-dark: #06b6d4;
-            --warning: #f59e0b;
-            --warning-dark: #d97706;
-            --danger: #ef4444;
-            --danger-dark: #dc2626;
-
-            /* Novas cores específicas */
-            --cyan: #00c1d4;
-            --cyan-dark: #0091a8;
-            --cyan-glow: rgba(0, 193, 212, 0.4);
-            --cyan-light: rgba(0, 193, 212, 0.1);
-            
-            /* Cores de fundo */
-            --dark-bg: #0f172a;
-            --darker-bg: #020617;
-            --card-bg: #1e293b;
-            --card-hover: #334155;
-            --card-border: rgba(255, 255, 255, 0.1);
-            --glass-bg: rgba(30, 41, 59, 0.7);
-            --glass-border: rgba(255, 255, 255, 0.15);
-
-            /* Cores de texto */
-            --text: #f1f5f9;
-            --text-muted: #94a3b8;
-            --text-light: #cbd5e1;
-
-            /* Cores específicas para ferramentas */
-            --coliseum: #d97706;
-            --arduino: #00979d;
-            --construct: #8b5cf6;
-            --p5js: #f472b6;
-            --codepen: #10b981;
-            --expo: #6366f1;
-            --firebase: #fbbf24;
-            --github: #60a5fa;
-            --drive: #22c55e;
-            --meet: #0d9488;
-            --robotica: #f97316;
-            --invntor: #06b6d4;
-            --javascript: #f0db4f;
-            --javascript-dark: #f7df1e;
-            --kwiter: var(--cyan);
-            --trash: #22d3ee;
-            --trex: #f59e0b;
-            --breakout: #8b5cf6;
-
-            /* Efeitos visuais */
-            --glow-primary: 0 0 20px rgba(14, 165, 233, 0.4);
-            --glow-secondary: 0 0 20px rgba(126, 34, 206, 0.4);
-            --glow-accent: 0 0 20px rgba(236, 72, 153, 0.4);
-            --glow-cyan: 0 0 20px var(--cyan-glow);
-            --shadow: 0 10px 25px rgba(2, 6, 23, 0.5);
-            --shadow-hover: 0 15px 35px rgba(2, 6, 23, 0.7);
-
-            /* Layout */
-            --border-radius: 20px;
-            --border-radius-sm: 12px;
-            --border-radius-lg: 28px;
-            --border-radius-xl: 40px;
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-
-            /* Espaçamentos */
-            --space-xs: 0.5rem;
-            --space-sm: 1rem;
-            --space-md: 1.5rem;
-            --space-lg: 2rem;
-            --space-xl: 3rem;
-            --space-2xl: 4rem;
-        }
-
-        /* ===== RESET E BASE ===== */
         * {
             margin: 0;
             padding: 0;
@@ -98,13 +18,11 @@
         }
 
         body {
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-            background: linear-gradient(135deg, var(--darker-bg) 0%, var(--dark-bg) 100%);
-            color: var(--text);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0a0a0f 0%, #0f0f1a 100%);
+            color: #e8e8f0;
+            line-height: 1.5;
             min-height: 100vh;
-            line-height: 1.6;
-            overflow-x: hidden;
-            position: relative;
         }
 
         body::before {
@@ -112,2262 +30,918 @@
             position: fixed;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            background: 
-                radial-gradient(circle at 20% 30%, rgba(14, 165, 233, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(126, 34, 206, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 40% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 70%, rgba(236, 72, 153, 0.06) 0%, transparent 40%),
+                radial-gradient(circle at 40% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 40%);
+            pointer-events: none;
             z-index: -1;
-            animation: gradientShift 15s ease infinite alternate;
         }
 
-        /* ===== LAYOUT PRINCIPAL ===== */
         .container {
-            max-width: 1400px;
+            max-width: 1300px;
             margin: 0 auto;
-            padding: var(--space-md);
-            position: relative;
-            z-index: 1;
+            padding: 1.5rem;
         }
 
-        /* ===== CABEÇALHO ATUALIZADO ===== */
+        /* ===== CABEÇALHO ===== */
         header {
             text-align: center;
-            padding: var(--space-xl) 0 var(--space-lg);
-            position: relative;
-            margin-bottom: var(--space-lg);
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: var(--space-sm);
-            margin-bottom: var(--space-lg);
+            padding: 2rem 0 1.5rem;
         }
 
         .logo {
-            display: flex;
+            display: inline-flex;
             align-items: center;
-            gap: var(--space-sm);
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px);
-            padding: var(--space-md) var(--space-xl);
-            border-radius: var(--border-radius-xl);
-            border: 2px solid var(--glass-border);
-            box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-            transition: var(--transition);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .logo::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary), var(--accent));
+            gap: 0.75rem;
+            background: rgba(20, 20, 30, 0.6);
+            backdrop-filter: blur(12px);
+            padding: 0.8rem 2rem;
+            border-radius: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.2s ease;
         }
 
         .logo:hover {
-            transform: translateY(-3px) scale(1.02);
-            box-shadow: var(--shadow-hover), var(--glow-primary);
+            border-color: rgba(14, 165, 233, 0.4);
+            transform: translateY(-2px);
         }
 
         .logo-icon {
-            font-size: 3rem;
+            font-size: 2rem;
             font-weight: 800;
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-shadow: var(--glow-primary);
-            animation: pulse 2s infinite;
-        }
-
-        .logo-text {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
         }
 
         .logo-text h1 {
-            font-size: 2.8rem;
-            font-weight: 900;
-            background: linear-gradient(90deg, var(--primary), var(--accent));
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #fff, #a0a0c0);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin: 0;
-            letter-spacing: -0.5px;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
         }
 
         .logo-text .tagline {
-            font-size: 1rem;
-            color: var(--text-muted);
-            margin-top: 4px;
-            font-weight: 500;
+            font-size: 0.8rem;
+            color: #6b7280;
         }
 
+        /* ===== STATUS BAR ===== */
         .status-bar {
             display: flex;
             justify-content: center;
-            gap: var(--space-md);
-            margin-top: var(--space-md);
+            gap: 1.5rem;
+            margin-top: 1rem;
             flex-wrap: wrap;
         }
 
         .status-item {
             display: flex;
             align-items: center;
-            gap: var(--space-xs);
-            background: var(--glass-bg);
-            backdrop-filter: blur(10px);
-            padding: var(--space-sm) var(--space-md);
-            border-radius: var(--border-radius-lg);
-            border: 1px solid var(--glass-border);
-            font-size: 0.95rem;
-            color: var(--text-light);
-            transition: var(--transition);
-        }
-
-        .status-item:hover {
-            transform: translateY(-2px);
-            border-color: var(--primary);
-            box-shadow: var(--glow-primary);
+            gap: 0.5rem;
+            background: rgba(20, 20, 30, 0.5);
+            backdrop-filter: blur(8px);
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         .status-item i {
-            color: var(--success);
-            font-size: 1.1rem;
+            color: #0ea5e9;
         }
 
         .status-item .count {
-            font-weight: 800;
-            color: var(--primary);
-            font-size: 1.1rem;
-        }
-
-        /* ===== BARRA DE PESQUISA ATUALIZADA ===== */
-        .search-section {
-            max-width: 900px;
-            margin: 0 auto var(--space-xl);
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px);
-            border-radius: var(--border-radius-xl);
-            padding: var(--space-lg);
-            border: 2px solid var(--glass-border);
-            box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .search-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary), var(--accent), var(--cyan));
-            animation: gradientFlow 3s linear infinite;
-        }
-
-        .search-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: var(--space-lg);
-        }
-
-        .search-header h3 {
-            display: flex;
-            align-items: center;
-            gap: var(--space-sm);
-            font-size: 1.4rem;
-            color: var(--text);
             font-weight: 700;
+            color: #0ea5e9;
         }
 
-        .search-header h3 i {
-            color: var(--primary);
-            background: rgba(14, 165, 233, 0.1);
-            padding: 10px;
-            border-radius: 12px;
+        /* ===== SEARCH ===== */
+        .search-section {
+            max-width: 800px;
+            margin: 0 auto 2rem;
         }
 
-        .search-stats {
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            font-weight: 500;
+        .search-wrapper {
+            background: rgba(20, 20, 30, 0.6);
+            backdrop-filter: blur(12px);
+            border-radius: 60px;
+            padding: 0.25rem;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.2s ease;
         }
 
-        .search-container {
-            position: relative;
-            margin-bottom: var(--space-md);
+        .search-wrapper:focus-within {
+            border-color: rgba(14, 165, 233, 0.4);
+            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
         }
 
         .search-bar {
-            position: relative;
             display: flex;
-            gap: var(--space-sm);
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.25rem 0.25rem 0.25rem 1rem;
         }
 
-        .search-input-wrapper {
-            flex: 1;
-            position: relative;
+        .search-bar i {
+            color: #6b7280;
+            font-size: 1rem;
         }
 
         .search-input {
-            width: 100%;
-            padding: 22px 160px 22px 25px;
+            flex: 1;
+            background: transparent;
             border: none;
-            border-radius: var(--border-radius-lg);
-            font-size: 1.1rem;
-            background: rgba(2, 6, 23, 0.9);
-            color: var(--text);
-            border: 2px solid var(--card-border);
-            transition: var(--transition);
+            padding: 0.9rem 0;
+            color: #fff;
+            font-size: 0.95rem;
             outline: none;
-            font-weight: 500;
-        }
-
-        .search-input:focus {
-            border-color: var(--primary);
-            box-shadow: var(--glow-primary);
-            background: rgba(2, 6, 23, 0.95);
         }
 
         .search-input::placeholder {
-            color: var(--text-muted);
-            font-weight: 400;
+            color: #4a4a5a;
         }
 
         .search-buttons {
-            position: absolute;
-            right: 15px;
-            top: 50%;
-            transform: translateY(-50%);
             display: flex;
-            gap: 12px;
+            gap: 0.5rem;
         }
 
         .search-btn {
-            padding: 14px 24px;
+            padding: 0.6rem 1.2rem;
             border: none;
-            border-radius: var(--border-radius-lg);
-            font-weight: 700;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.85rem;
             cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-size: 1rem;
-            letter-spacing: 0.3px;
-            text-transform: uppercase;
+            transition: all 0.2s ease;
+            font-family: inherit;
         }
 
         .btn-portal {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white;
-            box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4);
-        }
-
-        .btn-google {
-            background: linear-gradient(135deg, var(--danger), var(--danger-dark));
-            color: white;
-            box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+            background: linear-gradient(135deg, #0ea5e9, #0284c7);
+            color: #fff;
         }
 
         .btn-portal:hover {
-            transform: translateY(-3px) scale(1.05);
-            box-shadow: 0 10px 25px rgba(14, 165, 233, 0.6);
+            transform: scale(0.98);
+        }
+
+        .btn-google {
+            background: rgba(255, 255, 255, 0.1);
+            color: #e8e8f0;
         }
 
         .btn-google:hover {
-            transform: translateY(-3px) scale(1.05);
-            box-shadow: 0 10px 25px rgba(239, 68, 68, 0.6);
+            background: rgba(255, 255, 255, 0.15);
         }
 
-        /* ===== FILTROS RÁPIDOS ===== */
-        .quick-filters {
+        /* ===== FILTROS ===== */
+        .filters {
             display: flex;
-            gap: var(--space-sm);
+            gap: 0.5rem;
+            margin-top: 1rem;
             flex-wrap: wrap;
-            margin-top: var(--space-lg);
             justify-content: center;
         }
 
         .filter-btn {
-            padding: 12px 24px;
-            background: rgba(30, 41, 59, 0.6);
-            border: 2px solid var(--glass-border);
-            border-radius: var(--border-radius-xl);
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            font-weight: 600;
+            padding: 0.5rem 1rem;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            color: #9ca3af;
+            font-size: 0.8rem;
+            font-weight: 500;
             cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            transition: all 0.2s ease;
         }
 
         .filter-btn:hover {
-            transform: translateY(-2px);
-            background: rgba(14, 165, 233, 0.2);
-            border-color: var(--primary);
-            color: var(--text);
+            border-color: rgba(14, 165, 233, 0.5);
+            color: #fff;
         }
 
         .filter-btn.active {
-            background: var(--primary);
-            color: white;
-            border-color: var(--primary);
-            box-shadow: var(--glow-primary);
-            transform: translateY(-2px);
+            background: linear-gradient(135deg, #0ea5e9, #0284c7);
+            border-color: transparent;
+            color: #fff;
         }
 
-        /* ===== SEÇÃO DE FERRAMENTAS RECENTES ===== */
+        /* ===== RECENT SECTION ===== */
         .recent-section {
-            background: var(--glass-bg);
-            backdrop-filter: blur(20px);
-            border-radius: var(--border-radius-lg);
-            padding: var(--space-lg);
-            margin-bottom: var(--space-xl);
-            border: 2px solid var(--glass-border);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .recent-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--warning), var(--accent));
+            background: rgba(20, 20, 30, 0.4);
+            border-radius: 24px;
+            padding: 1.2rem;
+            margin-top: 1.5rem;
         }
 
         .section-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: var(--space-lg);
+            margin-bottom: 1rem;
         }
 
         .section-header h3 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #9ca3af;
             display: flex;
             align-items: center;
-            gap: var(--space-sm);
-            color: var(--text);
-            font-size: 1.3rem;
-            font-weight: 700;
-        }
-
-        .section-header h3 i {
-            color: var(--warning);
-            background: rgba(245, 158, 11, 0.1);
-            padding: 10px;
-            border-radius: 12px;
+            gap: 0.5rem;
         }
 
         .clear-recent {
-            background: rgba(239, 68, 68, 0.1);
-            border: 2px solid rgba(239, 68, 68, 0.3);
-            color: var(--danger);
-            padding: 10px 20px;
-            border-radius: var(--border-radius-lg);
-            font-size: 0.9rem;
-            font-weight: 600;
+            background: transparent;
+            border: none;
+            color: #6b7280;
+            font-size: 0.75rem;
             cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            transition: all 0.2s ease;
         }
 
         .clear-recent:hover {
-            background: rgba(239, 68, 68, 0.2);
-            border-color: var(--danger);
-            transform: translateY(-2px);
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
         }
 
         .recent-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: var(--space-md);
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
         }
 
-        /* ===== GRADE DE FERRAMENTAS PRINCIPAIS ===== */
+        .recent-item {
+            background: rgba(30, 30, 40, 0.8);
+            padding: 0.5rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .recent-item:hover {
+            background: linear-gradient(135deg, #0ea5e9, #0284c7);
+            transform: translateY(-2px);
+        }
+
+        /* ===== TOOLS GRID ===== */
         .tools-section {
-            margin-bottom: var(--space-xl);
-            position: relative;
+            margin: 2rem 0;
         }
 
         .tools-section h2 {
-            font-size: 2.2rem;
-            margin-bottom: var(--space-xl);
-            color: var(--text);
-            position: relative;
-            padding-left: var(--space-lg);
-            font-weight: 800;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
-        .tools-section h2::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            height: 100%;
-            width: 6px;
-            background: linear-gradient(to bottom, var(--primary), var(--accent));
-            border-radius: 3px;
+        .tools-section h2 i {
+            background: linear-gradient(135deg, #0ea5e9, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .tools-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: var(--space-lg);
+            grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+            gap: 1rem;
         }
 
-        /* ===== CARD DE FERRAMENTA ATUALIZADO ===== */
+        /* ===== CARDS ===== */
         .tool-card {
-            background: var(--card-bg);
-            border-radius: var(--border-radius-lg);
-            padding: var(--space-lg);
-            transition: var(--transition);
+            background: rgba(20, 20, 30, 0.6);
+            backdrop-filter: blur(8px);
+            border-radius: 20px;
+            padding: 1.2rem;
             cursor: pointer;
-            border: 2px solid var(--card-border);
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-            backdrop-filter: blur(10px);
-        }
-
-        .tool-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
-            transition: left 0.7s;
-        }
-
-        .tool-card:hover::before {
-            left: 100%;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+            border: 1px solid rgba(255, 255, 255, 0.06);
         }
 
         .tool-card:hover {
-            transform: translateY(-8px) scale(1.03);
-            border-color: var(--primary);
-            box-shadow: var(--shadow-hover), var(--glow-primary);
+            transform: translateY(-4px);
+            background: rgba(30, 30, 40, 0.8);
+            border-color: rgba(14, 165, 233, 0.3);
         }
 
-        /* ESTILO ESPECIAL PARA PROJETO KWITER (CIANO) */
-        .tool-card[data-name*="kwiter"] {
-            border: 2px solid var(--cyan);
-            background: linear-gradient(135deg, rgba(0, 193, 212, 0.1), rgba(30, 41, 59, 0.9));
-        }
-
-        .tool-card[data-name*="kwiter"]:hover {
-            border-color: var(--cyan);
-            box-shadow: var(--shadow-hover), var(--glow-cyan);
-            transform: translateY(-8px) scale(1.05);
-        }
-
-        .tool-card[data-name*="kwiter"] .tool-card-badge {
-            background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
-        }
-
-        .tool-card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: var(--space-md);
-        }
-
-        .tool-card-badge {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white;
-            font-size: 0.75rem;
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
+        .tool-card:active {
+            transform: scale(0.98);
         }
 
         .tool-icon {
-            width: 70px;
-            height: 70px;
+            width: 52px;
+            height: 52px;
             display: flex;
             align-items: center;
             justify-content: center;
-            border-radius: var(--border-radius-lg);
-            margin-bottom: var(--space-md);
-            font-size: 2.4rem;
-            background: rgba(0, 0, 0, 0.3);
-            border: 2px solid rgba(255, 255, 255, 0.1);
-            transition: var(--transition);
+            border-radius: 16px;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+            transition: all 0.2s ease;
         }
 
         .tool-card:hover .tool-icon {
-            transform: scale(1.1);
-            border-color: var(--primary);
-        }
-
-        .tool-info {
-            flex: 1;
+            transform: scale(1.05);
         }
 
         .tool-info h3 {
-            font-size: 1.2rem;
-            margin-bottom: 8px;
-            color: var(--text);
-            font-weight: 700;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
         }
 
         .tool-info p {
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            line-height: 1.5;
-            margin-bottom: var(--space-md);
+            font-size: 0.75rem;
+            color: #9ca3af;
+            line-height: 1.4;
         }
 
         .tool-tags {
             display: flex;
-            gap: 8px;
+            gap: 0.5rem;
+            margin-top: 0.75rem;
             flex-wrap: wrap;
-            margin-top: auto;
         }
 
         .tool-tag {
-            font-size: 0.8rem;
-            padding: 4px 12px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            color: var(--text-muted);
-            font-weight: 500;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.7rem;
+            padding: 0.2rem 0.6rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            color: #a0a0b0;
         }
 
-        /* ===== CORES ESPECÍFICAS DOS ÍCONES ===== */
-        .nutror-icon {
-            background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-            color: white;
-            font-weight: 900;
-            font-size: 2.2rem;
-            border-radius: var(--border-radius-lg);
-            padding: 10px;
-        }
-
-        .coliseum { 
-            color: var(--coliseum);
-            text-shadow: 0 0 10px rgba(217, 119, 6, 0.4);
+        /* ===== ÍCONES COLORIDOS ===== */
+        .icon-nutror { background: linear-gradient(135deg, #ec4899, #db2777); color: #fff; box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3); }
+        .icon-coliseum { background: linear-gradient(135deg, #f59e0b, #d97706); color: #fff; box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3); }
+        .icon-invntor { background: linear-gradient(135deg, #06b6d4, #0891b2); color: #fff; box-shadow: 0 4px 12px rgba(6, 182, 212, 0.3); }
+        .icon-robotica { background: linear-gradient(135deg, #f97316, #ea580c); color: #fff; box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3); }
+        .icon-construct { background: linear-gradient(135deg, #8b5cf6, #7c3aed); color: #fff; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); }
+        .icon-p5js { background: linear-gradient(135deg, #f472b6, #ec4899); color: #fff; box-shadow: 0 4px 12px rgba(244, 114, 182, 0.3); }
+        .icon-codepen { background: linear-gradient(135deg, #10b981, #059669); color: #fff; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3); }
+        .icon-expo { background: linear-gradient(135deg, #6366f1, #4f46e5); color: #fff; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3); }
+        .icon-firebase { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #fff; box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3); }
+        .icon-github { background: linear-gradient(135deg, #60a5fa, #3b82f6); color: #fff; box-shadow: 0 4px 12px rgba(96, 165, 250, 0.3); }
+        .icon-drive { background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3); }
+        .icon-meet { background: linear-gradient(135deg, #0d9488, #0f766e); color: #fff; box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3); }
+        .icon-arduino { background: linear-gradient(135deg, #00979d, #007b7f); color: #fff; box-shadow: 0 4px 12px rgba(0, 151, 157, 0.3); }
+        .icon-kwiter { background: linear-gradient(135deg, #00c1d4, #0091a8); color: #fff; box-shadow: 0 4px 12px rgba(0, 193, 212, 0.4); }
+        .icon-javascript { background: linear-gradient(135deg, #f0db4f, #fbbf24); color: #1a1a2e; box-shadow: 0 4px 12px rgba(240, 219, 79, 0.3); }
+        .icon-breakout { background: linear-gradient(135deg, #8b5cf6, #a855f7); color: #fff; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); }
+        
+        /* Ícone especial do T-Rex do Google */
+        .icon-trex {
+            background: linear-gradient(135deg, #2d2d2d, #1a1a1a);
+            color: #6b7280;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
         }
         
-        .construct { 
-            color: var(--construct);
-            text-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
-        }
-        
-        .p5js { 
-            color: var(--p5js);
-            text-shadow: 0 0 10px rgba(244, 114, 182, 0.4);
-        }
-        
-        .codepen { 
-            color: var(--codepen);
-            text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
-        }
-        
-        .expo { 
-            color: var(--expo);
-            text-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
-        }
-        
-        .firebase { 
-            color: var(--firebase);
-            text-shadow: 0 0 10px rgba(251, 191, 36, 0.4);
-        }
-        
-        .github { 
-            color: var(--github);
-            text-shadow: 0 0 10px rgba(96, 165, 250, 0.4);
-        }
-        
-        .drive { 
-            color: var(--drive);
-            text-shadow: 0 0 10px rgba(34, 197, 94, 0.4);
-        }
-        
-        .meet { 
-            color: var(--meet);
-            text-shadow: 0 0 10px rgba(13, 148, 136, 0.4);
-        }
-        
-        .robotica { 
-            color: var(--robotica);
-            text-shadow: 0 0 10px rgba(249, 115, 22, 0.4);
-        }
-        
-        .invntor { 
-            color: var(--invntor);
-            text-shadow: 0 0 10px rgba(6, 182, 212, 0.4);
-        }
-        
-        .arduino { 
-            color: var(--arduino);
-            text-shadow: 0 0 10px rgba(0, 151, 157, 0.4);
-        }
-        
-        .javascript { 
-            color: var(--javascript);
-            text-shadow: 0 0 10px rgba(240, 219, 79, 0.4);
-        }
-        
-        /* ESTILO KWITER ESPECIAL */
-        .kwiter { 
-            background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
-            color: white;
-            font-weight: 900;
+        .icon-trex i {
             font-size: 2rem;
-            border-radius: var(--border-radius-lg);
-            padding: 10px;
-            box-shadow: 0 4px 15px var(--cyan-glow);
-            border: 2px solid rgba(0, 193, 212, 0.5);
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
         }
         
-        .trash { 
-            color: var(--trash);
-            text-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
+        /* Efeito de pixel art no hover do T-Rex */
+        .tool-card:hover .icon-trex {
+            background: linear-gradient(135deg, #3a3a3a, #2a2a2a);
+            box-shadow: 0 4px 15px rgba(107, 114, 128, 0.3);
         }
         
-        .trex { 
-            color: var(--trex);
-            text-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
-        }
-        
-        .breakout { 
-            color: var(--breakout);
-            text-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+        .icon-trash { background: linear-gradient(135deg, #22d3ee, #06b6d4); color: #fff; box-shadow: 0 4px 12px rgba(34, 211, 238, 0.3); }
+
+        /* ===== SEÇÕES ===== */
+        .arduino-section, .materials-section {
+            margin: 2rem 0;
         }
 
-        /* ===== SEÇÃO ARDUINO ===== */
-        .arduino-section {
-            background: linear-gradient(135deg, rgba(0, 151, 157, 0.15), rgba(2, 6, 23, 0.9));
-            border-radius: var(--border-radius-xl);
-            padding: var(--space-xl);
-            margin-bottom: var(--space-xl);
-            border: 2px solid rgba(0, 151, 157, 0.4);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .arduino-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 5px;
-            background: linear-gradient(90deg, var(--arduino), var(--success), var(--arduino));
-            animation: gradientFlow 3s linear infinite;
-        }
-
-        /* ===== SEÇÃO DE MATERIAIS ===== */
-        .materials-section {
-            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(2, 6, 23, 0.9));
-            border-radius: var(--border-radius-xl);
-            padding: var(--space-xl);
-            margin-bottom: var(--space-xl);
-            border: 2px solid var(--glass-border);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .materials-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 5px;
-            background: linear-gradient(90deg, var(--warning), var(--accent), var(--primary));
-            animation: gradientFlow 4s linear infinite;
-        }
-
-        .materials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: var(--space-lg);
-        }
-
-        .material-card {
-            background: rgba(30, 41, 59, 0.7);
-            border-radius: var(--border-radius-lg);
-            padding: var(--space-lg);
-            transition: var(--transition);
-            cursor: pointer;
-            border: 2px solid var(--card-border);
+        .arduino-section h2, .materials-section h2 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #9ca3af;
             display: flex;
-            flex-direction: column;
             align-items: center;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            backdrop-filter: blur(10px);
-            min-height: 160px;
-            justify-content: center;
+            gap: 0.5rem;
         }
 
-        .material-card:hover {
-            transform: translateY(-6px) scale(1.03);
-            border-color: var(--primary);
-            box-shadow: var(--shadow-hover), var(--glow-primary);
-        }
+        .arduino-section h2 i { color: #00979d; }
+        .materials-section h2 i { color: #f59e0b; }
 
-        .material-card::after {
-            content: 'PDF';
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            background: linear-gradient(135deg, var(--danger), var(--danger-dark));
-            color: white;
-            font-size: 0.75rem;
-            padding: 4px 10px;
-            border-radius: 15px;
-            font-weight: 700;
-            z-index: 2;
-        }
-
-        .material-card.repo::after {
-            content: 'GitHub';
-            background: linear-gradient(135deg, var(--github), #2563eb);
-        }
-
-        .material-card.exercises::after {
-            content: 'Exercícios';
-            background: linear-gradient(135deg, var(--warning), var(--warning-dark));
-        }
-
-        /* ESTILO ESPECIAL PARA T-REX */
-        .material-card[data-name*="trex"] {
-            border: 2px solid var(--trex);
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(30, 41, 59, 0.9));
-        }
-
-        .material-card[data-name*="trex"]:hover {
-            border-color: var(--trex);
-            box-shadow: 0 15px 35px rgba(245, 158, 11, 0.3);
-        }
-
-        .material-card .tool-icon {
-            width: 60px;
-            height: 60px;
-            margin-bottom: var(--space-md);
-        }
-
-        .material-card h3 {
-            font-size: 1.1rem;
-            margin-bottom: 5px;
-            color: var(--text);
-            font-weight: 700;
-        }
-
-        .material-card p {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            line-height: 1.4;
-        }
-
-        /* ===== MENSAGEM SEM RESULTADOS ===== */
+        /* ===== NO RESULTS ===== */
         .no-results {
             text-align: center;
-            padding: var(--space-2xl);
-            background: var(--glass-bg);
-            border-radius: var(--border-radius-xl);
-            margin: var(--space-xl) 0;
+            padding: 3rem;
+            background: rgba(20, 20, 30, 0.4);
+            border-radius: 24px;
             display: none;
-            border: 2px solid var(--glass-border);
-            backdrop-filter: blur(20px);
         }
 
         .no-results.show {
             display: block;
-            animation: fadeIn 0.6s ease-out;
         }
 
         .no-results .icon {
-            font-size: 5rem;
-            margin-bottom: var(--space-lg);
-            color: var(--text-muted);
+            font-size: 3rem;
+            margin-bottom: 1rem;
             opacity: 0.5;
         }
 
-        .no-results h3 {
-            font-size: 1.8rem;
-            margin-bottom: var(--space-sm);
-            color: var(--text);
-        }
-
-        .no-results p {
-            font-size: 1.1rem;
-            color: var(--text-muted);
-            margin-bottom: var(--space-lg);
-        }
-
-        /* ===== INSTRUÇÕES ===== */
+        /* ===== INSTRUCTIONS ===== */
         .instructions {
-            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(2, 6, 23, 0.9));
-            border-radius: var(--border-radius-xl);
-            padding: var(--space-xl);
-            margin: var(--space-xl) 0;
-            border: 2px solid var(--glass-border);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .instructions::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 5px;
-            background: linear-gradient(90deg, var(--primary), var(--accent), var(--cyan));
-            animation: gradientFlow 5s linear infinite;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: rgba(20, 20, 30, 0.3);
+            border-radius: 24px;
         }
 
         .instructions h2 {
             text-align: center;
-            margin-bottom: var(--space-xl);
-            color: var(--primary);
-            font-size: 2.2rem;
-            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
         }
 
         .instructions-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: var(--space-xl);
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
         }
 
         .instruction-card {
             text-align: center;
-            padding: var(--space-xl);
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: var(--border-radius-lg);
-            transition: var(--transition);
-            border: 2px solid transparent;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .instruction-card:hover {
-            transform: translateY(-8px) scale(1.02);
-            background: rgba(255, 255, 255, 0.08);
-            border-color: var(--primary);
-            box-shadow: var(--glow-primary);
+            padding: 1.2rem;
         }
 
         .instruction-card .icon {
-            font-size: 3.5rem;
-            margin-bottom: var(--space-lg);
-            color: var(--primary);
-            background: rgba(14, 165, 233, 0.1);
-            width: 90px;
-            height: 90px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            margin: 0 auto var(--space-lg);
-            border: 2px solid rgba(14, 165, 233, 0.3);
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+            background: linear-gradient(135deg, #0ea5e9, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .instruction-card h3 {
-            margin-bottom: var(--space-md);
-            color: var(--text);
-            font-size: 1.4rem;
-            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
         }
 
         .instruction-card p {
-            color: var(--text-muted);
-            font-size: 1rem;
-            line-height: 1.6;
+            font-size: 0.75rem;
+            color: #9ca3af;
         }
 
-        /* ===== RODAPÉ ===== */
+        /* ===== FOOTER ===== */
         footer {
             text-align: center;
-            padding: var(--space-xl) 0;
-            margin-top: var(--space-2xl);
-            border-top: 2px solid var(--glass-border);
-            color: var(--text-muted);
-            background: rgba(2, 6, 23, 0.7);
-            backdrop-filter: blur(20px);
-            border-radius: var(--border-radius-xl) var(--border-radius-xl) 0 0;
-        }
-
-        .footer-content {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: var(--space-md);
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 var(--space-md);
+            padding: 2rem 0 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 2rem;
         }
 
         .footer-links {
             display: flex;
-            gap: var(--space-xl);
-            margin: var(--space-md) 0;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
         }
 
         .footer-links a {
-            color: var(--text-muted);
+            color: #6b7280;
             text-decoration: none;
-            transition: var(--transition);
-            font-size: 1rem;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 8px;
+            font-size: 0.8rem;
+            transition: color 0.2s;
         }
 
         .footer-links a:hover {
-            color: var(--primary);
-            transform: translateY(-2px);
+            color: #0ea5e9;
         }
 
         .copyright {
-            font-size: 1rem;
-            margin-top: var(--space-sm);
+            font-size: 0.75rem;
+            color: #6b7280;
         }
 
-        .copyright .heart {
-            color: var(--accent);
-            animation: heartbeat 1.5s infinite;
-            display: inline-block;
-        }
-
-        /* ===== BOTÃO VOLTAR AO TOPO ===== */
+        /* ===== BACK TO TOP ===== */
         .back-to-top {
             position: fixed;
-            bottom: 40px;
-            right: 40px;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: white;
+            bottom: 20px;
+            right: 20px;
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #0ea5e9, #0284c7);
             border: none;
             border-radius: 50%;
+            color: #fff;
             cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
             opacity: 0;
             visibility: hidden;
-            transition: var(--transition);
-            z-index: 1000;
-            box-shadow: var(--glow-primary);
-            transform: scale(0);
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+            z-index: 100;
         }
 
         .back-to-top.visible {
             opacity: 1;
             visibility: visible;
-            transform: scale(1);
         }
 
         .back-to-top:hover {
-            background: linear-gradient(135deg, var(--primary-dark), #0369a1);
-            transform: scale(1.1);
-            box-shadow: 0 0 30px rgba(14, 165, 233, 0.6);
+            transform: translateY(-3px);
+        }
+
+        /* ===== TOAST ===== */
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: linear-gradient(135deg, #1a1a2e, #0f0f1a);
+            backdrop-filter: blur(12px);
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: #fff;
+            border: 1px solid rgba(14, 165, 233, 0.3);
+            opacity: 0;
+            transition: all 0.3s ease;
+            pointer-events: none;
+            z-index: 200;
+            white-space: nowrap;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
         }
 
         /* ===== ANIMAÇÕES ===== */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(30px); }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.05); opacity: 0.8; }
-            100% { transform: scale(1); opacity: 1; }
-        }
-
-        @keyframes gradientShift {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        @keyframes gradientFlow {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        @keyframes heartbeat {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.2); }
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
         .fade-in {
-            animation: fadeIn 0.8s ease-out forwards;
-            opacity: 0;
+            animation: fadeInUp 0.3s ease forwards;
         }
 
-        .float {
-            animation: float 3s ease-in-out infinite;
+        @keyframes trexRun {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-3px); }
         }
 
-        /* ===== IMAGENS E ÍCONES DINOSSAURO ===== */
-        .dino-icon {
-            position: relative;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, var(--trex), var(--warning-dark));
-            border-radius: 15px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.8rem;
-            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
-            border: 2px solid rgba(255, 255, 255, 0.2);
+        .tool-card:hover .icon-trex i {
+            animation: trexRun 0.3s ease infinite;
         }
 
-        .dino-icon::before {
-            content: '';
-            position: absolute;
-            width: 20px;
-            height: 10px;
-            background: white;
-            border-radius: 50%;
-            top: 15px;
-            left: 15px;
-            transform: rotate(-20deg);
+        /* ===== RESPONSIVO ===== */
+        @media (max-width: 640px) {
+            .container { padding: 1rem; }
+            .logo-text h1 { font-size: 1.4rem; }
+            .search-bar { padding: 0.2rem 0.2rem 0.2rem 1rem; }
+            .search-btn { padding: 0.5rem 0.8rem; font-size: 0.75rem; }
+            .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+            .tool-card { padding: 0.9rem; }
         }
 
-        .dino-icon::after {
-            content: '';
-            position: absolute;
-            width: 20px;
-            height: 10px;
-            background: white;
-            border-radius: 50%;
-            top: 15px;
-            right: 15px;
-            transform: rotate(20deg);
+        @media (max-width: 480px) {
+            .tools-grid { grid-template-columns: 1fr; }
+            .status-bar { gap: 0.8rem; }
+            .filters { gap: 0.4rem; }
+            .filter-btn { padding: 0.4rem 0.8rem; font-size: 0.7rem; }
+            .toast { white-space: normal; text-align: center; max-width: 90%; font-size: 0.7rem; }
         }
 
-        /* ===== MODAL DE DETALHES ===== */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(2, 6, 23, 0.95);
-            backdrop-filter: blur(20px);
-            z-index: 2000;
-            justify-content: center;
-            align-items: center;
-            padding: var(--space-md);
-        }
-
-        .modal.active {
-            display: flex;
-            animation: fadeIn 0.3s ease-out;
-        }
-
-        .modal-content {
-            background: var(--dark-bg);
-            border-radius: var(--border-radius-xl);
-            padding: var(--space-xl);
-            max-width: 600px;
-            width: 100%;
-            border: 2px solid var(--glass-border);
-            position: relative;
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
-        }
-
-        .modal-close {
-            position: absolute;
-            top: 25px;
-            right: 25px;
-            background: rgba(239, 68, 68, 0.1);
-            border: 2px solid rgba(239, 68, 68, 0.3);
-            color: var(--text);
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            font-size: 1.5rem;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .modal-close:hover {
-            background: var(--danger);
-            color: white;
-            transform: rotate(90deg);
-        }
-
-        /* ===== RESPONSIVIDADE ===== */
-        @media (max-width: 1200px) {
-            .tools-grid, .materials-grid {
-                grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-            }
-        }
-
-        @media (max-width: 992px) {
-            .tools-grid, .materials-grid {
-                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-            }
-            
-            .search-input {
-                padding-right: 140px;
-            }
-            
-            .logo-text h1 {
-                font-size: 2.2rem;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: var(--space-sm);
-            }
-
-            .logo {
-                padding: var(--space-md);
-            }
-
-            .logo-text h1 {
-                font-size: 1.8rem;
-            }
-
-            .tools-grid, .materials-grid {
-                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-                gap: var(--space-md);
-            }
-
-            .search-input {
-                padding: 18px 120px 18px 20px;
-                font-size: 1rem;
-            }
-
-            .search-buttons {
-                right: 10px;
-                gap: 8px;
-            }
-
-            .search-btn {
-                padding: 10px 16px;
-                font-size: 0.9rem;
-            }
-
-            .quick-filters {
-                justify-content: flex-start;
-                overflow-x: auto;
-                padding-bottom: 10px;
-            }
-
-            .instructions-grid {
-                grid-template-columns: 1fr;
-                gap: var(--space-lg);
-            }
-
-            .back-to-top {
-                bottom: 20px;
-                right: 20px;
-                width: 50px;
-                height: 50px;
-                font-size: 1.2rem;
-            }
-
-            .footer-links {
-                flex-direction: column;
-                gap: var(--space-md);
-                align-items: center;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .logo {
-                flex-direction: column;
-                text-align: center;
-                padding: var(--space-md);
-            }
-
-            .logo-text {
-                align-items: center;
-            }
-
-            .logo-text h1 {
-                font-size: 1.6rem;
-            }
-
-            .tools-grid, .materials-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .search-bar {
-                flex-direction: column;
-            }
-
-            .search-input-wrapper {
-                width: 100%;
-            }
-
-            .search-buttons {
-                position: static;
-                flex-direction: row;
-                margin-top: 15px;
-                transform: none;
-                justify-content: center;
-            }
-
-            .search-input {
-                padding: 15px 20px;
-                border-radius: var(--border-radius);
-            }
-
-            .status-bar {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .recent-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .tools-section h2,
-            .instructions h2 {
-                font-size: 1.8rem;
-            }
-        }
-
-        @media (max-width: 400px) {
-            .tools-grid, .materials-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .tool-card, .material-card {
-                max-width: 300px;
-                margin: 0 auto;
-            }
-            
-            .search-buttons {
-                flex-direction: column;
-            }
-            
-            .search-btn {
-                width: 100%;
-                justify-content: center;
-            }
-        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #1a1a2a; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(135deg, #0ea5e9, #ec4899); border-radius: 10px; }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <!-- CABEÇALHO -->
         <header>
-            <div class="logo-container">
-                <div class="logo">
-                    <div class="logo-icon">{ }</div>
-                    <div class="logo-text">
-                        <h1>HUB FOCO ENSINO</h1>
-                        <span class="tagline">Tecnologia & Inovação Educacional</span>
-                    </div>
+            <div class="logo">
+                <div class="logo-icon">🦖</div>
+                <div class="logo-text">
+                    <h1>FOCO ENSINO</h1>
+                    <span class="tagline">tecnologia & inovação educacional</span>
                 </div>
-                
-                <div class="status-bar">
-                    <div class="status-item">
-                        <i class="fas fa-check-circle"></i>
-                        <span><span class="count">24</span> Ferramentas Ativas</span>
-                    </div>
-                    <div class="status-item">
-                        <i class="fas fa-users"></i>
-                        <span>Acesso para <span class="count">Todos</span> os Alunos</span>
-                    </div>
-                    <div class="status-item">
-                        <i class="fas fa-sync-alt"></i>
-                        <span>Atualizado <span class="count">Diariamente</span></span>
-                    </div>
-                </div>
+            </div>
+            <div class="status-bar">
+                <div class="status-item"><i class="fas fa-cubes"></i> <span><span class="count" id="toolCount">0</span> recursos</span></div>
+                <div class="status-item"><i class="fas fa-graduation-cap"></i> <span>acesso livre para alunos</span></div>
+                <div class="status-item"><i class="fas fa-rocket"></i> <span>atualizado diariamente</span></div>
             </div>
         </header>
 
-        <!-- BARRA DE PESQUISA -->
         <section class="search-section">
-            <div class="search-header">
-                <h3><i class="fas fa-search"></i> Busca Inteligente</h3>
-                <div class="search-stats">
-                    <span id="toolCount">24 ferramentas disponíveis</span>
-                </div>
-            </div>
-
-            <div class="search-container">
+            <div class="search-wrapper">
                 <div class="search-bar">
-                    <div class="search-input-wrapper">
-                        <input type="text" 
-                               id="searchInput" 
-                               class="search-input" 
-                               placeholder="Digite o nome da ferramenta, aula ou material..." 
-                               autocomplete="off">
-                        <div class="search-buttons">
-                            <button class="search-btn btn-portal" id="searchButton">
-                                <i class="fas fa-search"></i> Portal
-                            </button>
-                            <button class="search-btn btn-google" id="googleSearchButton">
-                                <i class="fab fa-google"></i> Google
-                            </button>
-                        </div>
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Buscar ferramenta, aula ou material..." autocomplete="off">
+                    <div class="search-buttons">
+                        <button class="search-btn btn-portal" id="searchButton">Buscar</button>
+                        <button class="search-btn btn-google" id="googleSearchButton"><i class="fab fa-google"></i> Google</button>
                     </div>
                 </div>
-
-                <div class="quick-filters">
-                    <button class="filter-btn active" data-filter="all">Todas</button>
-                    <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
-                    <button class="filter-btn" data-filter="arduino">Arduino</button>
-                    <button class="filter-btn" data-filter="pdf">Materiais</button>
-                    <button class="filter-btn" data-filter="games">Jogos</button>
-                    <button class="filter-btn" data-filter="tools">Ferramentas</button>
-                </div>
+            </div>
+            <div class="filters" id="filterContainer">
+                <button class="filter-btn active" data-filter="all">✨ Todas</button>
+                <button class="filter-btn" data-filter="dev">💻 Dev</button>
+                <button class="filter-btn" data-filter="arduino">🔧 Arduino</button>
+                <button class="filter-btn" data-filter="games">🎮 Jogos</button>
+                <button class="filter-btn" data-filter="pdf">📚 Materiais</button>
             </div>
 
-            <!-- FERRAMENTAS RECENTES -->
-            <div class="recent-section">
+            <div class="recent-section" id="recentSection" style="display: none;">
                 <div class="section-header">
-                    <h3><i class="fas fa-history"></i> Acessados Recentemente</h3>
-                    <button class="clear-recent" id="clearRecent">
-                        <i class="fas fa-trash-alt"></i> Limpar
-                    </button>
+                    <h3><i class="fas fa-clock"></i> Acessados Recentemente</h3>
+                    <button class="clear-recent" id="clearRecent"><i class="fas fa-trash-alt"></i> Limpar</button>
                 </div>
-                <div class="recent-grid" id="recentToolsList">
-                    <!-- Gerado dinamicamente -->
-                </div>
+                <div class="recent-grid" id="recentToolsList"></div>
             </div>
         </section>
 
-        <!-- SEÇÃO PRINCIPAL DE FERRAMENTAS -->
-        <section class="tools-section">
-            <h2>Ferramentas Principais</h2>
-            <div class="tools-grid" id="mainToolsGrid">
-                <!-- App Nutror -->
-                <div class="tool-card fade-in" data-categories="dev tools" 
-                     data-url="https://app.nutror.com/resumo"
-                     data-name="app nutror resumo aprendizado">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <span class="nutror-icon">N</span>
-                        </div>
-                        <span class="tool-card-badge">Novo</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>App Nutror</h3>
-                        <p>Resumo e acompanhamento de aprendizado</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Educação</span>
-                            <span class="tool-tag">Acompanhamento</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Coliseum -->
-                <div class="tool-card fade-in" data-categories="games dev"
-                     data-url="https://coliseum-ebon.vercel.app/menu"
-                     data-name="coliseum plataforma cursos gamificada">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-landmark coliseum"></i>
-                        </div>
-                        <span class="tool-card-badge">Gamificação</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Coliseum</h3>
-                        <p>Plataforma de cursos com gamificação</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Cursos</span>
-                            <span class="tool-tag">Gamificação</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Invntor -->
-                <div class="tool-card fade-in" data-categories="tools"
-                     data-url="https://ai2.appinventor.mit.edu/?locale=pt_BR"
-                     data-name="invntor app inventário">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-boxes invntor"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Invntor</h3>
-                        <p>Sistema de controle de inventário</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Inventário</span>
-                            <span class="tool-tag">Organização</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Escola de Robótica -->
-                <div class="tool-card fade-in" data-categories="arduino dev"
-                     data-url="https://minhaescoladerobotica.club.hotmart.com/t/page/n2OM2pGr46?role=OWNER&classHash=DPeAdywX4W"
-                     data-name="escola robótica cursos">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-robot robotica"></i>
-                        </div>
-                        <span class="tool-card-badge">Robótica</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Escola de Robótica</h3>
-                        <p>Plataforma completa de cursos</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Cursos</span>
-                            <span class="tool-tag">Robótica</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Construct -->
-                <div class="tool-card fade-in" data-categories="games dev"
-                     data-url="https://editor.construct.net/"
-                     data-name="construct criar jogos">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-gamepad construct"></i>
-                        </div>
-                        <span class="tool-card-badge">Game Dev</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Construct</h3>
-                        <p>Crie jogos incríveis sem código</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Jogos</span>
-                            <span class="tool-tag">Desenvolvimento</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- p5.js -->
-                <div class="tool-card fade-in" data-categories="dev"
-                     data-url="https://editor.p5js.org/prof_focoensino/sketches"
-                     data-name="p5js biblioteca criativa">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-paint-brush p5js"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>p5.js</h3>
-                        <p>Biblioteca para programação criativa</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Programação</span>
-                            <span class="tool-tag">Arte</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CodePen -->
-                <div class="tool-card fade-in" data-categories="dev"
-                     data-url="https://codepen.io/your-work"
-                     data-name="codepen experiências código">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fab fa-codepen codepen"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>CodePen</h3>
-                        <p>Experiências interativas com código</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Frontend</span>
-                            <span class="tool-tag">Sandbox</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Expo -->
-                <div class="tool-card fade-in" data-categories="dev"
-                     data-url="https://expo.dev/"
-                     data-name="expo desenvolvimento mobile">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-mobile-alt expo"></i>
-                        </div>
-                        <span class="tool-card-badge">Mobile</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Expo</h3>
-                        <p>Desenvolvimento mobile com React Native</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">React Native</span>
-                            <span class="tool-tag">Mobile</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Firebase -->
-                <div class="tool-card fade-in" data-categories="dev tools"
-                     data-url="https://console.firebase.google.com/u/0/?hl=pt-br"
-                     data-name="firebase banco dados nuvem">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-database firebase"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Firebase</h3>
-                        <p>Backend como serviço e banco de dados</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Backend</span>
-                            <span class="tool-tag">Database</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- GitHub -->
-                <div class="tool-card fade-in" data-categories="dev tools"
-                     data-url="https://github.com/focoensino"
-                     data-name="github repositório código">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fab fa-github github"></i>
-                        </div>
-                        <span class="tool-card-badge">Open Source</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>GitHub</h3>
-                        <p>Repositório de código e projetos</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Versionamento</span>
-                            <span class="tool-tag">Colaboração</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Google Drive -->
-                <div class="tool-card fade-in" data-categories="tools"
-                     data-url="https://drive.google.com/drive/u/0/home"
-                     data-name="google drive materiais">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fab fa-google-drive drive"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Google Drive</h3>
-                        <p>Armazenamento e compartilhamento de materiais</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Armazenamento</span>
-                            <span class="tool-tag">Colaboração</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Google Meet -->
-                <div class="tool-card fade-in" data-categories="tools"
-                     data-url="https://meet.google.com/landing"
-                     data-name="google meet aulas digitais">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-video meet"></i>
-                        </div>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Google Meet</h3>
-                        <p>Videoconferências para aulas digitais</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Videoconferência</span>
-                            <span class="tool-tag">Aulas Online</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- MENSAGEM SEM RESULTADOS -->
-        <div class="no-results" id="noResults">
-            <div class="icon">
-                <i class="fas fa-search"></i>
-            </div>
-            <h3>Nenhuma ferramenta encontrada</h3>
-            <p>Não encontramos ferramentas correspondentes à sua busca.</p>
-            <button class="search-btn btn-google" id="googleFallbackSearch">
-                <i class="fab fa-google"></i> Pesquisar no Google
-            </button>
+        <div class="tools-section">
+            <h2><i class="fas fa-star"></i> Ferramentas Principais</h2>
+            <div class="tools-grid" id="toolsGrid"></div>
         </div>
 
-        <!-- SEÇÃO ARDUINO -->
-        <section class="arduino-section">
-            <h2 style="color: var(--arduino); margin-bottom: var(--space-xl);">
-                <i class="fas fa-microchip"></i> Projetos Arduino
-            </h2>
-            <div class="tools-grid">
-                <!-- Automação T-Rex -->
-                <div class="tool-card fade-in" data-categories="arduino"
-                     data-url="https://drive.google.com/file/d/1CmDq9IyrxZJlQgaNpVJoVcRII7ID-gsb/view?usp=drive_link"
-                     data-name="automação trex arduino projeto">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <div class="dino-icon">
-                                <i class="fas fa-dinosaur"></i>
-                            </div>
-                        </div>
-                        <span class="tool-card-badge" style="background: linear-gradient(135deg, var(--trex), var(--warning-dark));">Game</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Automação T-Rex</h3>
-                        <p>Projeto de automação do jogo do dinossauro</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Arduino</span>
-                            <span class="tool-tag">Automação</span>
-                        </div>
-                    </div>
-                </div>
+        <div class="no-results" id="noResults">
+            <div class="icon"><i class="fas fa-search"></i></div>
+            <h3>Nenhum resultado encontrado</h3>
+            <p>Tente outro termo ou use a busca do Google</p>
+        </div>
 
-                <!-- Lixeira Automática -->
-                <div class="tool-card fade-in" data-categories="arduino"
-                     data-url="https://drive.google.com/file/d/1i_ygHXG8P2e4wVXTZ-MlLJp90Re-GMiS/view?usp=drive_link"
-                     data-name="lixeira automática arduino">
-                    <div class="tool-card-header">
-                        <div class="tool-icon">
-                            <i class="fas fa-trash-alt trash"></i>
-                        </div>
-                        <span class="tool-card-badge" style="background: linear-gradient(135deg, var(--success), var(--success-dark));">IoT</span>
-                    </div>
-                    <div class="tool-info">
-                        <h3>Lixeira Automática</h3>
-                        <p>Projeto com sensores e automação</p>
-                        <div class="tool-tags">
-                            <span class="tool-tag">Arduino</span>
-                            <span class="tool-tag">Sensores</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <div class="arduino-section" id="arduinoSection">
+            <h2><i class="fas fa-microchip"></i> Projetos Arduino</h2>
+            <div class="tools-grid" id="arduinoGrid"></div>
+        </div>
 
-        <!-- SEÇÃO DE MATERIAIS -->
-        <section class="materials-section">
-            <h2>Materiais de Aula & Exercícios</h2>
-            <div class="materials-grid">
-                <!-- PROJETO KWITER - ESTILO ESPECIAL CIANO -->
-                <div class="material-card fade-in" data-categories="pdf"
-                     data-url="https://drive.google.com/file/d/1qFZ70_tc73ZhbTjhmIFIHxw5EOVh-b4W/view?usp=drive_link"
-                     data-name="projeto kwiter passo a passo">
-                    <div class="tool-icon">
-                        <span class="kwiter">K</span>
-                    </div>
-                    <h3 style="color: var(--cyan); font-weight: 800;">Projeto Kwiter</h3>
-                    <p>Passo a passo completo - Redes Sociais</p>
-                </div>
+        <div class="materials-section" id="materialsSection">
+            <h2><i class="fas fa-dragon"></i> Aulas do T-Rex (Jogo do Google Chrome)</h2>
+            <div class="tools-grid" id="materialsGrid"></div>
+        </div>
 
-                <!-- T-REX AULA 1 -->
-                <div class="material-card fade-in" data-categories="pdf games"
-                     data-url="https://drive.google.com/file/d/1BHC5_qYXj70iPQhvzqEkAMrfKEJA6s0V/view?usp=drive_link"
-                     data-name="trex aula 1 introdução">
-                    <div class="tool-icon">
-                        <div class="dino-icon">
-                            <i class="fas fa-dinosaur"></i>
-                        </div>
-                    </div>
-                    <h3>T-Rex Aula 1</h3>
-                    <p>Introdução ao jogo do dinossauro</p>
-                </div>
-
-                <!-- T-REX AULA 2 -->
-                <div class="material-card fade-in" data-categories="pdf games"
-                     data-url="https://drive.google.com/file/d/1HnlLVNS8Tt-vG9kPljClM12BAwAtdLdI/view?usp=drive_link"
-                     data-name="trex aula 2 movimentação">
-                    <div class="tool-icon">
-                        <div class="dino-icon">
-                            <i class="fas fa-dinosaur"></i>
-                        </div>
-                    </div>
-                    <h3>T-Rex Aula 2</h3>
-                    <p>Movimentação e obstáculos</p>
-                </div>
-
-                <!-- T-REX AULA 3 -->
-                <div class="material-card fade-in" data-categories="pdf games"
-                     data-url="https://drive.google.com/file/d/19wmgyH3dYuIV9btcEXcFj6lgqDCi-j5p/view?usp=drive_link"
-                     data-name="trex aula 3 colisões">
-                    <div class="tool-icon">
-                        <div class="dino-icon">
-                            <i class="fas fa-dinosaur"></i>
-                        </div>
-                    </div>
-                    <h3>T-Rex Aula 3</h3>
-                    <p>Colisões e sistema de pontuação</p>
-                </div>
-
-                <!-- T-REX AULA 4 - ADICIONADO -->
-                <div class="material-card fade-in" data-categories="pdf games"
-                     data-url="https://drive.google.com/file/d/1m0lhXhPTxqivQ346_j2q5qmZ-zoKvGSR/view?usp=drive_link"
-                     data-name="trex aula 4 finalização">
-                    <div class="tool-icon">
-                        <div class="dino-icon">
-                            <i class="fas fa-dinosaur"></i>
-                        </div>
-                    </div>
-                    <h3>T-Rex Aula 4</h3>
-                    <p>Finalização e otimizações</p>
-                </div>
-
-                <!-- BreakOut -->
-                <div class="material-card fade-in" data-categories="pdf games"
-                     data-url="https://drive.google.com/file/d/1BGG7MmjOfkPu-dIBQrMfDq4qIZCotv3e/view?usp=sharing"
-                     data-name="breakout jogo completo">
-                    <div class="tool-icon">
-                        <i class="fas fa-table-tennis-paddle-ball breakout"></i>
-                    </div>
-                    <h3>BreakOut</h3>
-                    <p>Jogo completo com física</p>
-                </div>
-
-                <!-- Exercícios JavaScript - Repositório -->
-                <div class="material-card repo fade-in" data-categories="pdf dev"
-                     data-url="https://github.com/focoensino/Exercicios-Javascritp"
-                     data-name="exercícios javascript repositório">
-                    <div class="tool-icon">
-                        <i class="fab fa-js javascript"></i>
-                    </div>
-                    <h3>Exercícios JS</h3>
-                    <p>Repositório no GitHub</p>
-                </div>
-
-                <!-- Exercícios JavaScript - Lista -->
-                <div class="material-card exercises fade-in" data-categories="pdf dev"
-                     data-url="https://focoensino.github.io/Exercicios-Javascritp/exercicios/"
-                     data-name="lista exercícios javascript online">
-                    <div class="tool-icon">
-                        <i class="fas fa-list-check javascript"></i>
-                    </div>
-                    <h3>Lista de Exercícios</h3>
-                    <p>Exercícios interativos online</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- INSTRUÇÕES -->
-        <section class="instructions">
-            <h2>Como usar o Portal</h2>
+        <div class="instructions">
+            <h2>Como usar o portal</h2>
             <div class="instructions-grid">
-                <div class="instruction-card">
-                    <div class="icon">
-                        <i class="fas fa-search"></i>
-                    </div>
-                    <h3>Busca Inteligente</h3>
-                    <p>Use a barra de pesquisa para encontrar ferramentas, aulas ou materiais específicos rapidamente.</p>
-                </div>
-                <div class="instruction-card">
-                    <div class="icon">
-                        <i class="fas fa-filter"></i>
-                    </div>
-                    <h3>Filtros Rápidos</h3>
-                    <p>Utilize os filtros para organizar por categoria: desenvolvimento, Arduino, jogos, etc.</p>
-                </div>
-                <div class="instruction-card">
-                    <div class="icon">
-                        <i class="fas fa-history"></i>
-                    </div>
-                    <h3>Acesso Rápido</h3>
-                    <p>As ferramentas usadas recentemente aparecem na seção "Acessados Recentemente".</p>
-                </div>
-                <div class="instruction-card">
-                    <div class="icon">
-                        <i class="fas fa-external-link-alt"></i>
-                    </div>
-                    <h3>Abertura em Nova Aba</h3>
-                    <p>Todos os links abrem em nova aba para você não perder o portal.</p>
-                </div>
+                <div class="instruction-card"><div class="icon"><i class="fas fa-search"></i></div><h3>Busque</h3><p>Digite o nome da ferramenta que precisa</p></div>
+                <div class="instruction-card"><div class="icon"><i class="fas fa-filter"></i></div><h3>Filtre</h3><p>Organize por categoria de interesse</p></div>
+                <div class="instruction-card"><div class="icon"><i class="fas fa-history"></i></div><h3>Recentes</h3><p>Ferramentas usadas ficam salvas</p></div>
+                <div class="instruction-card"><div class="icon"><i class="fas fa-external-link-alt"></i></div><h3>Nova aba</h3><p>Tudo abre sem perder o portal</p></div>
             </div>
-        </section>
+        </div>
 
-        <!-- RODAPÉ -->
         <footer>
-            <div class="footer-content">
-                <div class="footer-links">
-                    <a href="#"><i class="fas fa-question-circle"></i> Ajuda</a>
-                    <a href="#"><i class="fas fa-envelope"></i> Contato</a>
-                    <a href="#"><i class="fas fa-info-circle"></i> Sobre</a>
-                </div>
-                <p class="copyright">
-                    Desenvolvido com <span class="heart">❤️</span> para a Escola de Programação | &copy; 2025
-                </p>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: var(--space-xs);">
-                    v2.1 | Última atualização: <span id="currentDate"></span>
-                </p>
+            <div class="footer-links">
+                <a href="#"><i class="fas fa-question-circle"></i> Ajuda</a>
+                <a href="#"><i class="fas fa-envelope"></i> Contato</a>
+                <a href="#"><i class="fas fa-info-circle"></i> Sobre</a>
             </div>
+            <p class="copyright">FOCO ENSINO • tecnologia educacional • desenvolvido com <span style="color:#ec4899">❤️</span> para alunos</p>
         </footer>
     </div>
 
-    <!-- BOTÃO VOLTAR AO TOPO -->
-    <button class="back-to-top" id="backToTop">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- MODAL DE DETALHES -->
-    <div class="modal" id="toolModal">
-        <div class="modal-content">
-            <button class="modal-close" id="modalClose">&times;</button>
-            <h3 id="modalTitle">Detalhes da Ferramenta</h3>
-            <div id="modalContent">
-                <!-- Conteúdo dinâmico -->
-            </div>
-        </div>
-    </div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <div class="toast" id="toast"></div>
 
     <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // ===== INICIALIZAÇÃO =====
-            const searchInput = document.getElementById("searchInput");
-            const searchButton = document.getElementById("searchButton");
-            const googleSearchButton = document.getElementById("googleSearchButton");
-            const googleFallbackSearch = document.getElementById("googleFallbackSearch");
-            const clearRecentBtn = document.getElementById("clearRecent");
-            const backToTopBtn = document.getElementById("backToTop");
-            const toolModal = document.getElementById("toolModal");
-            const modalClose = document.getElementById("modalClose");
-            const filterBtns = document.querySelectorAll(".filter-btn");
-            const allToolCards = document.querySelectorAll(".tool-card, .material-card");
-            const recentToolsList = document.getElementById("recentToolsList");
-
-            // Variáveis de estado
-            let recentTools = JSON.parse(localStorage.getItem('recentTools')) || [];
-            let lastSearchTerm = "";
-            let currentFilter = "all";
-
-            // ===== ATUALIZAR DATA ATUAL =====
-            const currentDate = new Date();
-            const formattedDate = currentDate.toLocaleDateString('pt-BR', {
-                day: '2-digit',
-                month: 'long',
-                year: 'numeric'
-            });
-            document.getElementById("currentDate").textContent = formattedDate;
-
-            // ===== FUNÇÕES DE FERRAMENTAS RECENTES =====
-            function updateRecentToolsList() {
-                recentToolsList.innerHTML = '';
-                if (recentTools.length === 0) {
-                    recentToolsList.innerHTML = `
-                        <div style="grid-column: 1/-1; text-align: center; padding: var(--space-xl);">
-                            <div style="font-size: 3rem; color: var(--text-muted); margin-bottom: var(--space-md); opacity: 0.5;">
-                                <i class="fas fa-history"></i>
-                            </div>
-                            <p style="color: var(--text-muted); font-size: 1rem;">Nenhuma ferramenta acessada recentemente</p>
-                        </div>
-                    `;
-                    return;
-                }
-
-                recentTools.slice(0, 6).forEach(tool => {
-                    const card = document.createElement('div');
-                    card.className = 'tool-card';
-                    card.style.padding = 'var(--space-md)';
-                    card.style.borderRadius = 'var(--border-radius)';
-                    card.innerHTML = `
-                        <div style="display: flex; align-items: center; gap: var(--space-sm);">
-                            <div style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; 
-                                 background: rgba(255,255,255,0.1); border-radius: var(--border-radius-sm); border: 2px solid rgba(255,255,255,0.1);">
-                                <i class="${tool.icon || 'fas fa-link'}" style="font-size: 1.5rem;"></i>
-                            </div>
-                            <div style="flex: 1;">
-                                <h4 style="margin: 0 0 4px 0; font-size: 1rem; font-weight: 700; color: var(--text);">${tool.name}</h4>
-                                <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">${tool.category || 'Ferramenta'}</p>
-                            </div>
-                            <i class="fas fa-external-link-alt" style="color: var(--text-muted);"></i>
-                        </div>
-                    `;
-                    
-                    card.addEventListener('click', () => {
-                        window.open(tool.url, '_blank');
-                    });
-                    
-                    recentToolsList.appendChild(card);
-                });
-            }
-
-            function addToRecentTools(name, url, category = '', icon = '') {
-                // Remove se já existir
-                recentTools = recentTools.filter(tool => tool.url !== url);
-                // Adiciona no início
-                recentTools.unshift({ 
-                    name, 
-                    url, 
-                    category, 
-                    icon,
-                    timestamp: Date.now() 
-                });
-                // Mantém apenas as 6 mais recentes
-                recentTools = recentTools.slice(0, 6);
-                // Salva no localStorage
-                localStorage.setItem('recentTools', JSON.stringify(recentTools));
-                // Atualiza a lista
-                updateRecentToolsList();
-            }
-
-            // ===== FUNÇÕES DE PESQUISA =====
-            function performPortalSearch() {
-                const searchTerm = searchInput.value.toLowerCase().trim();
-                lastSearchTerm = searchTerm;
-
-                if (!searchTerm) {
-                    // Mostra todos os cards baseado no filtro atual
-                    applyFilter(currentFilter);
-                    document.getElementById('noResults').classList.remove('show');
-                    return;
-                }
-
-                let found = false;
-
-                allToolCards.forEach(card => {
-                    const cardName = card.querySelector('h3').textContent.toLowerCase();
-                    const cardDesc = card.querySelector('p').textContent.toLowerCase();
-                    const dataName = card.getAttribute('data-name')?.toLowerCase() || '';
-                    const categories = card.getAttribute('data-categories')?.toLowerCase() || '';
-
-                    if (cardName.includes(searchTerm) || 
-                        cardDesc.includes(searchTerm) || 
-                        dataName.includes(searchTerm) ||
-                        categories.includes(searchTerm)) {
-                        card.style.display = 'flex';
-                        card.classList.add('fade-in');
-                        found = true;
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-
-                if (!found) {
-                    document.getElementById('noResults').classList.add('show');
-                } else {
-                    document.getElementById('noResults').classList.remove('show');
-                }
-            }
-
-            function performGoogleSearch() {
-                const searchTerm = lastSearchTerm || searchInput.value.trim();
-                if (searchTerm) {
-                    const googleSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(searchTerm + " programação foco ensino")}`;
-                    window.open(googleSearchUrl, "_blank");
-                } else {
-                    window.open("https://www.google.com", "_blank");
-                }
-            }
-
-            // ===== FUNÇÕES DE FILTRO =====
-            function applyFilter(filter) {
-                currentFilter = filter;
-                
-                filterBtns.forEach(btn => {
-                    btn.classList.toggle('active', btn.dataset.filter === filter);
-                });
-
-                allToolCards.forEach(card => {
-                    const categories = card.getAttribute('data-categories') || '';
-                    
-                    if (filter === 'all' || categories.includes(filter)) {
-                        card.style.display = 'flex';
-                        card.classList.add('fade-in');
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-                
-                // Atualiza contador
-                const visibleCards = document.querySelectorAll('.tool-card[style*="display: flex"], .material-card[style*="display: flex"]');
-                document.getElementById('toolCount').textContent = `${visibleCards.length} ferramentas visíveis`;
-            }
-
-            // ===== EVENT LISTENERS =====
-            // Pesquisa
-            searchButton.addEventListener("click", performPortalSearch);
-            searchInput.addEventListener("keyup", function (event) {
-                if (event.key === "Enter") {
-                    performPortalSearch();
-                }
-            });
-
-            // Botões Google
-            googleSearchButton.addEventListener("click", performGoogleSearch);
-            googleFallbackSearch.addEventListener("click", performGoogleSearch);
-
-            // Filtros
-            filterBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    applyFilter(btn.dataset.filter);
-                });
-            });
-
-            // Limpar recentes
-            clearRecentBtn.addEventListener('click', () => {
-                if (recentTools.length > 0 && confirm('Deseja realmente limpar o histórico de ferramentas recentes?')) {
-                    recentTools = [];
-                    localStorage.removeItem('recentTools');
-                    updateRecentToolsList();
-                    
-                    // Feedback visual
-                    clearRecentBtn.innerHTML = '<i class="fas fa-check"></i> Limpo!';
-                    clearRecentBtn.style.background = 'rgba(34, 197, 94, 0.1)';
-                    clearRecentBtn.style.borderColor = 'rgba(34, 197, 94, 0.3)';
-                    clearRecentBtn.style.color = 'var(--success)';
-                    
-                    setTimeout(() => {
-                        clearRecentBtn.innerHTML = '<i class="fas fa-trash-alt"></i> Limpar';
-                        clearRecentBtn.style.background = '';
-                        clearRecentBtn.style.borderColor = '';
-                        clearRecentBtn.style.color = '';
-                    }, 2000);
-                }
-            });
-
-            // Abertura de ferramentas
-            allToolCards.forEach(card => {
-                card.addEventListener('click', function () {
-                    const url = this.getAttribute('data-url');
-                    const name = this.querySelector('h3').textContent;
-                    const category = this.getAttribute('data-categories')?.split(' ')[0] || '';
-                    const icon = this.querySelector('.tool-icon i')?.className || 
-                                this.querySelector('.dino-icon i')?.className || 
-                                this.querySelector('.kwiter') ? 'fas fa-file-alt' : 'fas fa-link';
-                    
-                    if (url) {
-                        // Efeito visual de clique
-                        this.style.transform = 'scale(0.95)';
-                        setTimeout(() => {
-                            this.style.transform = '';
-                        }, 200);
-                        
-                        addToRecentTools(name, url, category, icon);
-                        
-                        // Pequeno delay para melhor UX
-                        setTimeout(() => {
-                            window.open(url, '_blank');
-                        }, 100);
-                    }
-                });
-                
-                // Efeito hover
-                card.addEventListener('mouseenter', function() {
-                    this.style.zIndex = '10';
-                });
-                
-                card.addEventListener('mouseleave', function() {
-                    this.style.zIndex = '';
-                });
-            });
-
-            // Voltar ao topo
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 300) {
-                    backToTopBtn.classList.add('visible');
-                } else {
-                    backToTopBtn.classList.remove('visible');
-                }
-            });
-
-            backToTopBtn.addEventListener('click', () => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-                backToTopBtn.style.transform = 'scale(0.9)';
-                setTimeout(() => {
-                    backToTopBtn.style.transform = '';
-                }, 200);
-            });
-
-            // Fechar modal
-            modalClose.addEventListener('click', () => {
-                toolModal.classList.remove('active');
-            });
-
-            toolModal.addEventListener('click', (e) => {
-                if (e.target === toolModal) {
-                    toolModal.classList.remove('active');
-                }
-            });
-
-            // ===== EFEITO DE DIGITAÇÃO DINÂMICO =====
-            const placeholderTexts = [
-                "Digite 'kwiter' para projeto de redes sociais...",
-                "Busque por 'JavaScript' para exercícios...",
-                "Procure por 'Arduino' para projetos...",
-                "Encontre materiais de aula 'T-Rex'...",
-                "Pesquise por 'jogos' para desenvolvimento...",
-                "Digite 'coliseum' para cursos gamificados..."
+        (function() {
+            const TOOLS = [
+                { name: "App Nutror", desc: "Resumo e acompanhamento", url: "https://app.nutror.com/resumo", icon: "fas fa-chart-line", iconClass: "icon-nutror", category: "dev", tag: "Educação" },
+                { name: "Coliseum", desc: "Plataforma gamificada", url: "https://coliseum-ebon.vercel.app/menu", icon: "fas fa-landmark", iconClass: "icon-coliseum", category: "dev", tag: "Gamificação" },
+                { name: "Invntor", desc: "Controle de inventário", url: "https://ai2.appinventor.mit.edu/?locale=pt_BR", icon: "fas fa-boxes", iconClass: "icon-invntor", category: "tools", tag: "Inventário" },
+                { name: "Escola Robótica", desc: "Cursos de robótica", url: "https://minhaescoladerobotica.club.hotmart.com/t/page/n2OM2pGr46", icon: "fas fa-robot", iconClass: "icon-robotica", category: "arduino", tag: "Robótica" },
+                { name: "Construct", desc: "Crie jogos sem código", url: "https://editor.construct.net/", icon: "fas fa-gamepad", iconClass: "icon-construct", category: "games", tag: "Game Dev" },
+                { name: "p5.js", desc: "Programação criativa", url: "https://editor.p5js.org/prof_focoensino/sketches", icon: "fas fa-paint-brush", iconClass: "icon-p5js", category: "dev", tag: "Arte" },
+                { name: "CodePen", desc: "Sandbox frontend", url: "https://codepen.io/your-work", icon: "fab fa-codepen", iconClass: "icon-codepen", category: "dev", tag: "Frontend" },
+                { name: "Expo", desc: "React Native mobile", url: "https://expo.dev/", icon: "fas fa-mobile-alt", iconClass: "icon-expo", category: "dev", tag: "Mobile" },
+                { name: "Firebase", desc: "Backend na nuvem", url: "https://console.firebase.google.com/", icon: "fas fa-database", iconClass: "icon-firebase", category: "dev", tag: "Backend" },
+                { name: "GitHub", desc: "Repositório de código", url: "https://github.com/focoensino", icon: "fab fa-github", iconClass: "icon-github", category: "dev", tag: "Versionamento" },
+                { name: "Google Drive", desc: "Armazenamento", url: "https://drive.google.com/", icon: "fab fa-google-drive", iconClass: "icon-drive", category: "tools", tag: "Cloud" },
+                { name: "Google Meet", desc: "Videoconferências", url: "https://meet.google.com/", icon: "fas fa-video", iconClass: "icon-meet", category: "tools", tag: "Aulas" }
             ];
-            
-            let placeholderIndex = 0;
-            let charIndex = 0;
-            let isDeleting = false;
-            let typingSpeed = 100;
-            let isTyping = false;
 
-            function typePlaceholder() {
-                if (isTyping) return;
-                
-                const currentText = placeholderTexts[placeholderIndex];
-                
-                if (isDeleting) {
-                    searchInput.placeholder = currentText.substring(0, charIndex - 1);
-                    charIndex--;
-                    typingSpeed = 50;
-                } else {
-                    searchInput.placeholder = currentText.substring(0, charIndex + 1);
-                    charIndex++;
-                    typingSpeed = 100;
-                }
+            const ARDUINO_PROJECTS = [
+                { name: "Automação T-Rex", desc: "Automação do jogo do dinossauro", url: "https://drive.google.com/file/d/1CmDq9IyrxZJlQgaNpVJoVcRII7ID-gsb/view", icon: "fas fa-dragon", iconClass: "icon-trex", category: "arduino", tag: "Arduino" },
+                { name: "Lixeira Automática", desc: "Sensor de proximidade com Arduino", url: "https://drive.google.com/file/d/1i_ygHXG8P2e4wVXTZ-MlLJp90Re-GMiS/view", icon: "fas fa-trash-alt", iconClass: "icon-trash", category: "arduino", tag: "IoT" }
+            ];
 
-                if (!isDeleting && charIndex === currentText.length) {
-                    isDeleting = true;
-                    typingSpeed = 2000; // Pausa no final
-                } else if (isDeleting && charIndex === 0) {
-                    isDeleting = false;
-                    placeholderIndex = (placeholderIndex + 1) % placeholderTexts.length;
-                    typingSpeed = 1000; // Pausa entre textos
-                }
+            const MATERIALS = [
+                { name: "Projeto Kwiter", desc: "Passo a passo - rede social", url: "https://drive.google.com/file/d/1qFZ70_tc73ZhbTjhmIFIHxw5EOVh-b4W/view", icon: "fab fa-twitter", iconClass: "icon-kwiter", category: "pdf", tag: "Social" },
+                { name: "T-Rex Aula 1", desc: "Introdução ao jogo do Google", url: "https://drive.google.com/file/d/1BHC5_qYXj70iPQhvzqEkAMrfKEJA6s0V/view", icon: "fas fa-dragon", iconClass: "icon-trex", category: "games", tag: "T-Rex" },
+                { name: "T-Rex Aula 2", desc: "Movimentação do dinossauro", url: "https://drive.google.com/file/d/1HnlLVNS8Tt-vG9kPljClM12BAwAtdLdI/view", icon: "fas fa-dragon", iconClass: "icon-trex", category: "games", tag: "T-Rex" },
+                { name: "T-Rex Aula 3", desc: "Sistema de colisões", url: "https://drive.google.com/file/d/19wmgyH3dYuIV9btcEXcFj6lgqDCi-j5p/view", icon: "fas fa-dragon", iconClass: "icon-trex", category: "games", tag: "T-Rex" },
+                { name: "T-Rex Aula 4", desc: "Pontuação e finalização", url: "https://drive.google.com/file/d/1m0lhXhPTxqivQ346_j2q5qmZ-zoKvGSR/view", icon: "fas fa-dragon", iconClass: "icon-trex", category: "games", tag: "T-Rex" },
+                { name: "BreakOut", desc: "Jogo completo com física", url: "https://drive.google.com/file/d/1BGG7MmjOfkPu-dIBQrMfDq4qIZCotv3e/view", icon: "fas fa-table-tennis", iconClass: "icon-breakout", category: "games", tag: "Game" },
+                { name: "Exercícios JS", desc: "Repositório GitHub", url: "https://github.com/focoensino/Exercicios-Javascritp", icon: "fab fa-js", iconClass: "icon-javascript", category: "dev", tag: "JavaScript" },
+                { name: "Lista JS Online", desc: "Exercícios interativos", url: "https://focoensino.github.io/Exercicios-Javascritp/exercicios/", icon: "fas fa-list-check", iconClass: "icon-javascript", category: "dev", tag: "JavaScript" }
+            ];
 
-                setTimeout(typePlaceholder, typingSpeed);
+            let recentTools = [];
+            let currentFilter = "all";
+            let searchTimeout = null;
+
+            const toolsGrid = document.getElementById("toolsGrid");
+            const arduinoGrid = document.getElementById("arduinoGrid");
+            const materialsGrid = document.getElementById("materialsGrid");
+            const searchInput = document.getElementById("searchInput");
+            const searchBtn = document.getElementById("searchButton");
+            const googleBtn = document.getElementById("googleSearchButton");
+            const clearRecentBtn = document.getElementById("clearRecent");
+            const backToTop = document.getElementById("backToTop");
+            const noResults = document.getElementById("noResults");
+            const recentSection = document.getElementById("recentSection");
+            const recentList = document.getElementById("recentToolsList");
+            const toast = document.getElementById("toast");
+            const toolCountSpan = document.getElementById("toolCount");
+
+            try {
+                const stored = localStorage.getItem("foco_recent_tools");
+                if (stored) recentTools = JSON.parse(stored).slice(0, 6);
+            } catch(e) { recentTools = []; }
+
+            function showToast(msg) {
+                toast.textContent = msg;
+                toast.classList.add("show");
+                setTimeout(() => toast.classList.remove("show"), 2000);
             }
 
-            // Inicia o efeito apenas se o campo estiver vazio e sem foco
-            searchInput.addEventListener('focus', () => {
-                isTyping = true;
-                if (searchInput.value === '') {
-                    searchInput.placeholder = "Digite o nome da ferramenta, aula ou material...";
+            function saveRecents() {
+                localStorage.setItem("foco_recent_tools", JSON.stringify(recentTools.slice(0, 6)));
+                updateRecentUI();
+            }
+
+            function addRecent(tool) {
+                recentTools = recentTools.filter(t => t.url !== tool.url);
+                recentTools.unshift({ ...tool, timestamp: Date.now() });
+                if (recentTools.length > 6) recentTools.pop();
+                saveRecents();
+                showToast(`🦖 ${tool.name} adicionado aos recentes`);
+            }
+
+            function updateRecentUI() {
+                if (recentTools.length === 0) {
+                    recentSection.style.display = "none";
+                    return;
                 }
-            });
+                recentSection.style.display = "block";
+                recentList.innerHTML = recentTools.map(tool => `
+                    <div class="recent-item" data-url="${tool.url}" data-name="${tool.name}">
+                        <i class="${tool.icon || 'fas fa-link'}" style="font-size: 0.7rem;"></i>
+                        <span>${tool.name.length > 20 ? tool.name.slice(0,18)+'...' : tool.name}</span>
+                    </div>
+                `).join('');
+                
+                document.querySelectorAll(".recent-item").forEach(el => {
+                    el.addEventListener("click", (e) => {
+                        e.stopPropagation();
+                        const url = el.dataset.url;
+                        if (url) window.open(url, "_blank");
+                    });
+                });
+            }
 
-            searchInput.addEventListener('blur', () => {
-                isTyping = false;
-                if (searchInput.value === '') {
-                    typePlaceholder();
-                } else {
-                    searchInput.placeholder = "Digite o nome da ferramenta, aula ou material...";
-                }
-            });
-
-            // ===== ANIMAÇÃO DE ENTRADA =====
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('fade-in');
-                        observer.unobserve(entry.target);
+            function createCard(tool) {
+                const card = document.createElement("div");
+                card.className = "tool-card fade-in";
+                card.setAttribute("data-categories", tool.category);
+                card.setAttribute("data-name", tool.name.toLowerCase());
+                card.setAttribute("data-url", tool.url);
+                
+                card.innerHTML = `
+                    <div class="tool-icon ${tool.iconClass}">
+                        <i class="${tool.icon}"></i>
+                    </div>
+                    <div class="tool-info">
+                        <h3>${tool.name}</h3>
+                        <p>${tool.desc}</p>
+                        <div class="tool-tags"><span class="tool-tag">${tool.tag || tool.category}</span></div>
+                    </div>
+                `;
+                
+                card.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    const url = card.dataset.url;
+                    if (url) {
+                        addRecent({ name: tool.name, url: url, icon: tool.icon });
+                        window.open(url, "_blank");
                     }
                 });
-            }, observerOptions);
+                return card;
+            }
 
-            document.querySelectorAll('.tool-card, .material-card, .instruction-card').forEach(card => {
-                observer.observe(card);
-            });
-
-            // Anima todos os cards inicialmente
-            setTimeout(() => {
-                document.querySelectorAll('.fade-in').forEach((card, index) => {
-                    card.style.animationDelay = `${index * 0.1}s`;
-                });
-            }, 500);
-
-            // ===== CONTADOR DE FERRAMENTAS =====
-            const toolCountElement = document.getElementById('toolCount');
-            const totalTools = document.querySelectorAll('.tool-card, .material-card').length;
-            toolCountElement.textContent = `${totalTools} ferramentas disponíveis`;
-
-            // ===== INICIALIZAÇÃO FINAL =====
-            updateRecentToolsList();
-            applyFilter('all');
-            
-            // Inicia o efeito de digitação
-            setTimeout(typePlaceholder, 1000);
-
-            // Efeito de inicialização
-            document.body.style.opacity = '0';
-            document.body.style.transition = 'opacity 0.8s ease-in';
-            
-            setTimeout(() => {
-                document.body.style.opacity = '1';
+            function renderAll() {
+                toolsGrid.innerHTML = "";
+                arduinoGrid.innerHTML = "";
+                materialsGrid.innerHTML = "";
                 
-                // Efeito de boas-vindas
-                const logo = document.querySelector('.logo');
-                if (logo) {
-                    logo.style.animation = 'pulse 2s ease-in-out';
+                let searchTerm = searchInput.value.toLowerCase().trim();
+                
+                if (searchTerm) {
+                    const filteredTools = TOOLS.filter(t => t.name.toLowerCase().includes(searchTerm) || t.desc.toLowerCase().includes(searchTerm));
+                    const filteredArduino = ARDUINO_PROJECTS.filter(a => a.name.toLowerCase().includes(searchTerm) || a.desc.toLowerCase().includes(searchTerm));
+                    const filteredMaterials = MATERIALS.filter(m => m.name.toLowerCase().includes(searchTerm) || m.desc.toLowerCase().includes(searchTerm));
+                    
+                    filteredTools.forEach(t => toolsGrid.appendChild(createCard(t)));
+                    filteredArduino.forEach(a => arduinoGrid.appendChild(createCard(a)));
+                    filteredMaterials.forEach(m => materialsGrid.appendChild(createCard(m)));
+                    
+                    const hasResults = filteredTools.length > 0 || filteredArduino.length > 0 || filteredMaterials.length > 0;
+                    noResults.classList.toggle("show", !hasResults && searchTerm !== "");
+                    toolCountSpan.textContent = filteredTools.length + filteredArduino.length + filteredMaterials.length;
+                    return;
                 }
-            }, 300);
+                
+                let filteredTools = TOOLS;
+                let filteredArduino = ARDUINO_PROJECTS;
+                let filteredMaterials = MATERIALS;
+                
+                if (currentFilter !== "all") {
+                    filteredTools = TOOLS.filter(t => t.category === currentFilter);
+                    filteredArduino = ARDUINO_PROJECTS.filter(a => a.category === currentFilter);
+                    filteredMaterials = MATERIALS.filter(m => m.category === currentFilter);
+                }
+                
+                filteredTools.forEach(t => toolsGrid.appendChild(createCard(t)));
+                filteredArduino.forEach(a => arduinoGrid.appendChild(createCard(a)));
+                filteredMaterials.forEach(m => materialsGrid.appendChild(createCard(m)));
+                
+                const totalVisible = filteredTools.length + filteredArduino.length + filteredMaterials.length;
+                toolCountSpan.textContent = totalVisible;
+                noResults.classList.remove("show");
+            }
 
-            // ===== ATALHO DE TECLADO =====
-            document.addEventListener('keydown', (e) => {
-                // Ctrl + F para focar na busca
-                if ((e.ctrlKey || e.metaKey) && e.key === 'f') {
+            function performSearch() { renderAll(); }
+            function googleSearch() {
+                const term = searchInput.value.trim();
+                window.open(`https://www.google.com/search?q=${encodeURIComponent(term + " programação foco ensino")}`, "_blank");
+            }
+
+            searchInput.addEventListener("input", () => {
+                if (searchTimeout) clearTimeout(searchTimeout);
+                searchTimeout = setTimeout(() => performSearch(), 250);
+            });
+            searchBtn.addEventListener("click", performSearch);
+            googleBtn.addEventListener("click", googleSearch);
+            
+            document.querySelectorAll(".filter-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    currentFilter = btn.dataset.filter;
+                    searchInput.value = "";
+                    renderAll();
+                });
+            });
+            
+            clearRecentBtn.addEventListener("click", () => {
+                recentTools = [];
+                saveRecents();
+                showToast("🗑️ Histórico limpo");
+            });
+            
+            window.addEventListener("scroll", () => {
+                backToTop.classList.toggle("visible", window.scrollY > 300);
+            });
+            backToTop.addEventListener("click", () => {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+            
+            document.addEventListener("keydown", (e) => {
+                if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
                     e.preventDefault();
                     searchInput.focus();
-                    searchInput.select();
                 }
-                
-                // Escape para limpar busca
-                if (e.key === 'Escape') {
-                    searchInput.value = '';
-                    applyFilter('all');
+                if (e.key === "Escape") {
+                    searchInput.value = "";
+                    performSearch();
                     searchInput.blur();
                 }
             });
-
-            // ===== EFEITO DE CONFETE NO LOGO =====
-            const logoIcon = document.querySelector('.logo-icon');
-            if (logoIcon) {
-                logoIcon.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    
-                    // Efeito visual
-                    logoIcon.style.animation = 'pulse 0.5s ease-in-out';
-                    setTimeout(() => {
-                        logoIcon.style.animation = '';
-                    }, 500);
-                    
-                    // Scroll para o topo
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                });
-            }
-
-            console.log('🚀 Portal FOCO ENSINO iniciado com sucesso!');
-            console.log('📊 Total de ferramentas:', totalTools);
-            console.log('💾 Ferramentas recentes:', recentTools.length);
-        });
+            
+            renderAll();
+            updateRecentUI();
+            
+            console.log("🦖 Portal FOCO ENSINO com T-Rex do Google carregado!");
+        })();
     </script>
 </body>
 
