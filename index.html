@@ -330,6 +330,7 @@
             cursor: pointer;
             transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
             border: 1px solid rgba(255, 255, 255, 0.06);
+            position: relative;
         }
 
         .tool-card:hover {
@@ -383,6 +384,45 @@
             background: rgba(255, 255, 255, 0.05);
             border-radius: 20px;
             color: #a0a0b0;
+        }
+
+        /* ===== BOTÃO CRIAR NOVO PEN ===== */
+        .create-pen-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 0.5rem;
+        }
+
+        .create-pen-btn {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: #fff;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+            width: 100%;
+            justify-content: center;
+        }
+
+        .create-pen-btn:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .create-pen-btn:active {
+            transform: scale(0.98);
+        }
+
+        .create-pen-btn i {
+            font-size: 1rem;
         }
 
         /* ===== ÍCONES COLORIDOS ===== */
@@ -617,6 +657,7 @@
             .search-btn { padding: 0.5rem 0.8rem; font-size: 0.75rem; }
             .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
             .tool-card { padding: 0.9rem; }
+            .create-pen-btn { font-size: 0.75rem; padding: 0.5rem 1rem; }
         }
 
         @media (max-width: 480px) {
@@ -826,6 +867,18 @@
                 card.setAttribute("data-name", tool.name.toLowerCase());
                 card.setAttribute("data-url", tool.url);
                 
+                // Verifica se é o card do CodePen para adicionar o botão
+                let buttonHTML = '';
+                if (tool.name === "CodePen") {
+                    buttonHTML = `
+                        <div class="create-pen-wrapper">
+                            <button class="create-pen-btn" onclick="window.open('https://codepen.io/pen', '_blank')">
+                                <i class="fas fa-plus-circle"></i> Criar Novo Pen
+                            </button>
+                        </div>
+                    `;
+                }
+                
                 card.innerHTML = `
                     <div class="tool-icon ${tool.iconClass}">
                         <i class="${tool.icon}"></i>
@@ -835,9 +888,21 @@
                         <p>${tool.desc}</p>
                         <div class="tool-tags"><span class="tool-tag">${tool.tag || tool.category}</span></div>
                     </div>
+                    ${buttonHTML}
                 `;
                 
+                // Previne que o clique no botão dispare o evento do card
+                const penBtn = card.querySelector('.create-pen-btn');
+                if (penBtn) {
+                    penBtn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                    });
+                }
+                
                 card.addEventListener("click", (e) => {
+                    // Verifica se o clique não foi no botão
+                    if (e.target.closest('.create-pen-btn')) return;
+                    
                     e.stopPropagation();
                     const url = card.dataset.url;
                     if (url) {
